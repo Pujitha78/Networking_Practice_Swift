@@ -1,18 +1,6 @@
-//
-//  SmartPhoneResourceAccessor.swift
-//  ComponentsDemo
-//
-//  Created by CodeCat15 on 5/28/20.
-//  Copyright © 2020 CodeCat15. All rights reserved.
-//
 
 import Foundation
 
-/*Hey there, thank you for downloading the code, if you have any questions regarding the code or query string in general, please feel free to ask question regarding the same. I will be happy to help.
-
- Please do like the video and share it with your iOS group and do subscribe to the channel ~CodeCat15
-
- */
 
 extension Encodable
 {

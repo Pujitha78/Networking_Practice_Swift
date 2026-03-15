@@ -5,11 +5,6 @@ PlaygroundPage.current.needsIndefiniteExecution = true
  Post API in swift or how to call an API in swift has always been a hot topic for swift programmers, and mostly how to call post API in swift. Writing clean code for post JSON API using encodable protocol with generics is something new. In this swift tutorial, we will go through using some of the tricks we have already used in our how to use get API in swift.
 
  To post an api in swift, we are not going to use any third party but we will use urlsession to post data with parameters to an API. To work with post API we have use jsonecoder, jsondecoder, urlsession and urlrequest which are all native classes to make post request to the server.
-
- In this swift post API tutorial in Hindi, you will learn how you can optimize your code, clean it up and use it as a utility for all your projects.
-
- If you have not seen my earlier video where I am explaining how you can use generics, closures and @escaping keyword then I urge you to watch my API series playlist and learn how easy it is to call a get API in swift and to write clean code for the same.
-
 */
 
 struct HttpUtility

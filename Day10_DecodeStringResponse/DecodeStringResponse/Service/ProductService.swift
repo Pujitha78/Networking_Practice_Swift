@@ -2,16 +2,6 @@
 
 import Foundation
 
-/*
- 
-Hey there, I hope the session was helpful.
-If you have any queries then please feel free to ask and if you think the content was helpful then please do consider sharing the channel with your iOS group.
- 
-Subscribe to the channel to stay upto date with the best coding practices in iOS programming.
-
- Regards
- Ravi
- */
 
 struct ProductService {
     

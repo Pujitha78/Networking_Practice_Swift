@@ -14,9 +14,8 @@ import UIKit
 
  Many beginners when displaying image from the server face the problem of UITableView freeze or having a glitch while scrolling the UITableView
 
- In this video, I will present an example where we use lazy loading with UITableView in swift to resolve that issue. Along with lazy loading, I will also explain how we can cache an image in swift using NSCache.
+ I will present an example where we use lazy loading with UITableView in swift to resolve that issue. Along with lazy loading, how we can cache an image in swift using NSCache.
 
- Now it's important that I say that I am just explaining the general concept of lazy loading and image caching here with a small example of what they are and what problem they solve.
 
  There are way better libraries that you can use which handle many complex scenarios for lazy loading an image like the one I mention in this video which is SDWebImage.
  */
